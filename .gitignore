@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# environment variables
+.env*
+!.env.example
+
+# logs
+*.log
+
+# build
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
